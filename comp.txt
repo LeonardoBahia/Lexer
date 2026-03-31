@@ -1,0 +1,21 @@
+int soma(int a, int b) {
+    int resultado = a + b;
+    return resultado;
+}
+
+int main() {
+    int x = 10;
+    int y = 20;
+    int total;
+
+    // chamada da função
+    total = soma(x, y);
+
+    if (total > 20) {
+        printf("Resultado maior que 20: %d\n", total);
+    } else {
+        printf("Resultado menor ou igual a 20\n");
+    }
+
+    return 0;
+}
